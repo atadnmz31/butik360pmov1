@@ -1,0 +1,6 @@
+{
+  "name": "BUTİK360MBY",
+  "description": "Butik360 için Instagram hashtag araştırması, potansiyel butik yönetimi ve e-posta iletişim otomasyonu paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
